@@ -1,0 +1,11 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+# These exact releases clear pnpm's 24-hour window on 2026-12-17 at 16:00 UTC.
+minimumReleaseAgeExclude:
+  - '@storybook/builder-vite@11.0.7'
+  - '@storybook/preact-vite@11.0.7'
+  - '@storybook/preact@11.0.7'
+  - storybook@11.0.7
+packages:
+  - web
